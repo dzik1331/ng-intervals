@@ -2,10 +2,10 @@ import {AfterViewInit, Component, ElementRef, Input, OnInit, Renderer2, ViewChil
 import {NgIntervalsService} from "./ng-intervals.service";
 
 @Component({
-    selector: 'intervals',
-    templateUrl: './ng-intervals.component.html',
-    styleUrls: ['./ng-intervals.component.scss'],
-    standalone: false
+  selector: 'intervals',
+  templateUrl: './ng-intervals.component.html',
+  styleUrls: ['./ng-intervals.component.scss'],
+  standalone: true
 })
 
 
@@ -49,7 +49,7 @@ export class NgIntervalsComponent implements OnInit, AfterViewInit {
       this.renderer.addClass(intervalDiv, 'interval-child');
       this.renderer.setStyle(intervalDiv, 'width', width + '%');
       this.renderer.setStyle(intervalDiv, 'left', left + '%');
-      this.renderer.setStyle(intervalDiv, 'background', this.styleOptions.childIntervalColor);
+      this.renderer.setStyle(intervalDiv, 'background', interval.color ?? this.styleOptions.childIntervalColor);
       this.renderer.appendChild(this.intervalsHandler.nativeElement, intervalDiv);
     });
   }
@@ -110,6 +110,7 @@ export interface Intervals {
   upper: number;
   lowerClose: boolean;
   upperClose: boolean;
+  color?: string;
 }
 
 export interface StyleOptions {

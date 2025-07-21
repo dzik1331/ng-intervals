@@ -1,8 +1,7 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
-
+import {NgIntervalsComponent} from "../../projects/ng-intervals/src/lib/ng-intervals.component";
 import { AppComponent } from './app.component';
-import {NgIntervalsModule} from "../../projects/ng-intervals/src/lib/ng-intervals.module";
 
 @NgModule({
   declarations: [
@@ -10,7 +9,7 @@ import {NgIntervalsModule} from "../../projects/ng-intervals/src/lib/ng-interval
   ],
   imports: [
     BrowserModule,
-    NgIntervalsModule
+    NgIntervalsComponent
   ],
   providers: [],
   bootstrap: [AppComponent]

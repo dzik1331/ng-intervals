@@ -1,14 +1,14 @@
 {
   "name": "ng-intervals",
-  "version": "2.0.1",
+  "version": "20.0.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/dzik1331/ng-intervals"
   },
   "license": "MIT",
   "peerDependencies": {
-    "@angular/common": "^12.0.1",
-    "@angular/core": "^12.0.1"
+    "@angular/common": "^20.1.2",
+    "@angular/core": "^20.1.2"
   },
   "dependencies": {
     "tslib": "^2.1.0"

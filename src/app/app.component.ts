@@ -13,7 +13,8 @@ export class AppComponent {
       lower: 0,
       lowerClose: true,
       upper: 0.3456,
-      upperClose: true
+      upperClose: true,
+      color: '#f3df0b'
     },
     {
       lower: 0.5,
@@ -26,6 +27,13 @@ export class AppComponent {
       lowerClose: true,
       upper: 1,
       upperClose: true
+    },
+    {
+      lower: 0.2,
+      lowerClose: true,
+      upper: 0.4,
+      upperClose: true,
+      color: '#39d340'
     }
   ];
 }

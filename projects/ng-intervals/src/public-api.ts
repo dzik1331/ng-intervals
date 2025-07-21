@@ -4,4 +4,3 @@
 
 export * from './lib/ng-intervals.service';
 export * from './lib/ng-intervals.component';
-export * from './lib/ng-intervals.module';

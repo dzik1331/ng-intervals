@@ -6,7 +6,7 @@ Show used intervals on axis
 
 # Usage
 
-Import `IntervalsModule` into your app's module.
+Import `NgIntervalsComponent` into your app's module.
 
 ###### Module
 ```typescript
@@ -15,7 +15,7 @@ import { BrowserModule } from '@angular/platform-browser';
  
  
  import { AppComponent } from './app.component';
- import {IntervalsModule} from 'ng-ranges';
+ import {NgIntervalsComponent} from 'ng-ranges';
  
  
  @NgModule({
@@ -24,7 +24,7 @@ import { BrowserModule } from '@angular/platform-browser';
    ],
    imports: [
      BrowserModule,
-     IntervalsModule
+     NgIntervalsComponent
    ],
    providers: [],
    bootstrap: [AppComponent]
@@ -49,7 +49,8 @@ export class AppComponent {
       lower: 0,
       lowerClose: true,
       upper: 0.3456,
-      upperClose: true
+      upperClose: true,
+      color: '#f3df0b'
     },
     {
       lower: 0.5,
@@ -70,6 +71,9 @@ export class AppComponent {
 * min - Minimal value of interval
 * max - Maximal value of interval
 * intervals - Datas of interval, example:
+* color - optional range color, 
+
+example:
   ```
   {
        lower: 0, //lower value
