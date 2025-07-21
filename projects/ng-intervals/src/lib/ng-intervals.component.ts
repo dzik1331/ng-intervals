@@ -2,9 +2,10 @@ import {AfterViewInit, Component, ElementRef, Input, OnInit, Renderer2, ViewChil
 import {NgIntervalsService} from "./ng-intervals.service";
 
 @Component({
-  selector: 'intervals',
-  templateUrl: './ng-intervals.component.html',
-  styleUrls: ['./ng-intervals.component.scss']
+    selector: 'intervals',
+    templateUrl: './ng-intervals.component.html',
+    styleUrls: ['./ng-intervals.component.scss'],
+    standalone: false
 })
 
 
